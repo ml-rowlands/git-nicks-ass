@@ -21427,6 +21427,15 @@
       "type": "TrailRun",
       "url": "https://www.strava.com/activities/21147278785",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 15,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21159853941",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39174,6 +39183,15 @@
           "distance": 14532.0,
           "elevation_gain": 58.0,
           "moving_time": 5209.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21159853941"
+          ],
+          "count": 1,
+          "distance": 14367.0,
+          "elevation_gain": 116.0,
+          "moving_time": 5140.0
         }
       },
       "Swim": {
@@ -40778,7 +40796,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T15:08:42.198903+00:00",
+  "generated_at": "2026-11-29T15:08:50.099074+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",

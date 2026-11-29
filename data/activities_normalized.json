@@ -30950,5 +30950,18 @@
     "start_date_local": "2026-11-27T13:27:53Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 14367.0,
+    "elevation_gain": 116.0,
+    "id": "21159853941",
+    "moving_time": 5140.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T15:41:34Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
