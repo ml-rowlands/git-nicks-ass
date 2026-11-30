@@ -30963,5 +30963,18 @@
     "start_date_local": "2026-11-28T15:41:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 11815.0,
+    "elevation_gain": 115.0,
+    "id": "21170931788",
+    "moving_time": 5625.0,
+    "name": "Lunch Nordic Ski",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-11-29T11:10:23Z",
+    "type": "NordicSki",
+    "year": 2026
   }
 ]
