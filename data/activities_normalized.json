@@ -30976,5 +30976,18 @@
     "start_date_local": "2026-11-29T11:10:23Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 12116.0,
+    "elevation_gain": 260.0,
+    "id": "21183956127",
+    "moving_time": 4551.0,
+    "name": "Afternoon Trail Run",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-11-30T17:53:03Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
