@@ -21472,6 +21472,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21228547988",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 11,
+      "name": "Lunch Nordic Ski",
+      "subtype": "NordicSki",
+      "type": "NordicSki",
+      "url": "https://www.strava.com/activities/21254157114",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 13,
+      "name": "Afternoon Trail Run",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21255198686",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38017,6 +38035,15 @@
           "distance": 11815.0,
           "elevation_gain": 115.0,
           "moving_time": 5625.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21254157114"
+          ],
+          "count": 1,
+          "distance": 12044.0,
+          "elevation_gain": 231.0,
+          "moving_time": 6754.0
         }
       },
       "Ride": {
@@ -40130,6 +40157,15 @@
           "distance": 12116.0,
           "elevation_gain": 260.0,
           "moving_time": 4551.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21255198686"
+          ],
+          "count": 1,
+          "distance": 17373.0,
+          "elevation_gain": 1038.0,
+          "moving_time": 7773.0
         }
       },
       "WeightTraining": {
@@ -40868,7 +40904,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T15:08:24.333847+00:00",
+  "generated_at": "2026-12-07T15:09:48.309075+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",
