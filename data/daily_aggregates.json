@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:09:46.683149+00:00",
+  "generated_at": "2026-12-09T15:11:30.163210+00:00",
   "years": {
     "2017": {
       "Elliptical": {
@@ -18674,6 +18674,15 @@
           "distance": 17373.0,
           "elevation_gain": 1038.0,
           "moving_time": 7773.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21280296629"
+          ],
+          "count": 1,
+          "distance": 13732.0,
+          "elevation_gain": 535.0,
+          "moving_time": 5380.0
         }
       },
       "WeightTraining": {
