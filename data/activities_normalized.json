@@ -31106,5 +31106,44 @@
     "start_date_local": "2026-12-14T14:41:30Z",
     "type": "SkateNordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21360810841",
+    "moving_time": 1234.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T15:49:40Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21360810874",
+    "moving_time": 638.0,
+    "name": "Afternoon Row",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-15T16:10:35Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 10827.0,
+    "elevation_gain": 26.0,
+    "id": "21361344568",
+    "moving_time": 3354.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T17:44:32Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
