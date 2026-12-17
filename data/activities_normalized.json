@@ -31145,5 +31145,31 @@
     "start_date_local": "2026-12-15T17:44:32Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 13286.0,
+    "elevation_gain": 230.0,
+    "id": "21370378938",
+    "moving_time": 3452.0,
+    "name": "Lunch Skate Nordic Ski",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "SkateNordicSki",
+    "start_date_local": "2026-12-16T12:21:05Z",
+    "type": "SkateNordicSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 17753.0,
+    "elevation_gain": 292.0,
+    "id": "21373053302",
+    "moving_time": 7015.0,
+    "name": "Afternoon Trail Run",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-16T16:59:35Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
