@@ -21589,6 +21589,15 @@
       "type": "NordicSki",
       "url": "https://www.strava.com/activities/21381994552",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21393787681",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39417,6 +39426,15 @@
           "distance": 10827.0,
           "elevation_gain": 26.0,
           "moving_time": 3354.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21393787681"
+          ],
+          "count": 1,
+          "distance": 14895.0,
+          "elevation_gain": 52.0,
+          "moving_time": 4850.0
         }
       },
       "SkateNordicSki": {
@@ -41104,7 +41122,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T15:08:39.038750+00:00",
+  "generated_at": "2026-12-19T15:08:09.012579+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",

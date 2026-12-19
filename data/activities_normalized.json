@@ -31184,5 +31184,18 @@
     "start_date_local": "2026-12-17T09:02:32Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 14895.0,
+    "elevation_gain": 52.0,
+    "id": "21393787681",
+    "moving_time": 4850.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T17:02:37Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
