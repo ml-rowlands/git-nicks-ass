@@ -31197,5 +31197,31 @@
     "start_date_local": "2026-12-18T17:02:37Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 1882.0,
+    "elevation_gain": 0.0,
+    "id": "21415452644",
+    "moving_time": 1112.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T16:35:01Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 9737.0,
+    "elevation_gain": 66.0,
+    "id": "21415452669",
+    "moving_time": 3439.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T15:29:42Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
