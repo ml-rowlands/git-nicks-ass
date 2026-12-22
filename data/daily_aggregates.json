@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:08:51.182269+00:00",
+  "generated_at": "2026-12-22T15:09:14.305457+00:00",
   "years": {
     "2017": {
       "Elliptical": {
@@ -16747,6 +16747,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 638.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21427375432"
+          ],
+          "count": 1,
+          "distance": 2040.0,
+          "elevation_gain": 0.0,
+          "moving_time": 548.0
         }
       },
       "Run": {
@@ -17845,6 +17854,16 @@
           "distance": 11619.0,
           "elevation_gain": 66.0,
           "moving_time": 4551.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21427375428",
+            "21427375440"
+          ],
+          "count": 2,
+          "distance": 9606.0,
+          "elevation_gain": 115.0,
+          "moving_time": 4031.0
         }
       },
       "SkateNordicSki": {
@@ -19499,6 +19518,16 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1234.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21427375422",
+            "21427375430"
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1981.0
         }
       },
       "Workout": {

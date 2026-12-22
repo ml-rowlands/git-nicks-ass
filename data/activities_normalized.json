@@ -31223,5 +31223,70 @@
     "start_date_local": "2026-12-20T15:29:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21427375422",
+    "moving_time": 556.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T17:07:46Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 2220.0,
+    "elevation_gain": 0.0,
+    "id": "21427375428",
+    "moving_time": 1360.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T20:38:06Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21427375430",
+    "moving_time": 1425.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T16:31:22Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 2040.0,
+    "elevation_gain": 0.0,
+    "id": "21427375432",
+    "moving_time": 548.0,
+    "name": "Afternoon Row",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-21T16:57:14Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 7386.0,
+    "elevation_gain": 115.0,
+    "id": "21427375440",
+    "moving_time": 2671.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T15:41:00Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
