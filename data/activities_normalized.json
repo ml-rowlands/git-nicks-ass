@@ -31327,5 +31327,44 @@
     "start_date_local": "2026-12-23T15:37:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 24226.0,
+    "elevation_gain": 568.0,
+    "id": "21458925369",
+    "moving_time": 6199.0,
+    "name": "Siri, play some Hank Williams. \u201cOkay, Hank Williams Jr. on Spotify\u201d",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "SkateNordicSki",
+    "start_date_local": "2026-12-24T13:29:07Z",
+    "type": "SkateNordicSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 2333.0,
+    "elevation_gain": 0.0,
+    "id": "21460270180",
+    "moving_time": 1503.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T20:33:48Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21460350298",
+    "moving_time": 1458.0,
+    "name": "Night Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-24T21:05:37Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

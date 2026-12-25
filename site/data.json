@@ -21688,6 +21688,33 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21449048158",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 13,
+      "name": "Siri, play some Hank Williams. \u201cOkay, Hank Williams Jr. on Spotify\u201d",
+      "subtype": "SkateNordicSki",
+      "type": "SkateNordicSki",
+      "url": "https://www.strava.com/activities/21458925369",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 20,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21460270180",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 21,
+      "name": "Night Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21460350298",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39572,6 +39599,15 @@
           "distance": 12889.0,
           "elevation_gain": 120.0,
           "moving_time": 4596.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21460270180"
+          ],
+          "count": 1,
+          "distance": 2333.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1503.0
         }
       },
       "SkateNordicSki": {
@@ -39592,6 +39628,15 @@
           "distance": 13286.0,
           "elevation_gain": 230.0,
           "moving_time": 3452.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21458925369"
+          ],
+          "count": 1,
+          "distance": 24226.0,
+          "elevation_gain": 568.0,
+          "moving_time": 6199.0
         }
       },
       "Swim": {
@@ -41245,6 +41290,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1469.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21460350298"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1458.0
         }
       },
       "Workout": {
@@ -41278,7 +41332,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T15:09:14.788444+00:00",
+  "generated_at": "2026-12-25T15:08:23.346776+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",
