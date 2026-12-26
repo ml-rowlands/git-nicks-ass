@@ -31366,5 +31366,18 @@
     "start_date_local": "2026-12-24T21:05:37Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 12903.5,
+    "elevation_gain": 226.0,
+    "id": "21467640558",
+    "moving_time": 4718.0,
+    "name": "When the world needed him most, Christmas Batman disappeared",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T14:52:45Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

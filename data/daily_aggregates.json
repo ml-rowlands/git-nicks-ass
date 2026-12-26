@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:08:23.317641+00:00",
+  "generated_at": "2026-12-26T15:07:32.891769+00:00",
   "years": {
     "2017": {
       "Elliptical": {
@@ -17891,6 +17891,15 @@
           "distance": 2333.0,
           "elevation_gain": 0.0,
           "moving_time": 1503.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21467640558"
+          ],
+          "count": 1,
+          "distance": 12903.5,
+          "elevation_gain": 226.0,
+          "moving_time": 4718.0
         }
       },
       "SkateNordicSki": {
