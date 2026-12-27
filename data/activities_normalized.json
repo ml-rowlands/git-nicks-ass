@@ -31379,5 +31379,18 @@
     "start_date_local": "2026-12-25T14:52:45Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 25313.4,
+    "elevation_gain": 585.2,
+    "id": "21477853452",
+    "moving_time": 6584.0,
+    "name": "Still unsure how they\u2019re \u201cskinny\u201d",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-26T11:55:19Z",
+    "type": "NordicSki",
+    "year": 2026
   }
 ]

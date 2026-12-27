@@ -21724,6 +21724,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21467640558",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 11,
+      "name": "Still unsure how they\u2019re \u201cskinny\u201d",
+      "subtype": "NordicSki",
+      "type": "NordicSki",
+      "url": "https://www.strava.com/activities/21477853452",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38287,6 +38296,15 @@
           "distance": 21217.0,
           "elevation_gain": 357.0,
           "moving_time": 11772.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21477853452"
+          ],
+          "count": 1,
+          "distance": 25313.4,
+          "elevation_gain": 585.2,
+          "moving_time": 6584.0
         }
       },
       "Ride": {
@@ -41350,7 +41368,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T15:07:32.918135+00:00",
+  "generated_at": "2026-12-27T15:07:26.656942+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",
