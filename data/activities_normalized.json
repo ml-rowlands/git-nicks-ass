@@ -31392,5 +31392,70 @@
     "start_date_local": "2026-12-26T11:55:19Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 21613.9,
+    "elevation_gain": 217.0,
+    "id": "21488993568",
+    "moving_time": 5360.0,
+    "name": "Look Ma no poles",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-27T09:53:50Z",
+    "type": "NordicSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21491971081",
+    "moving_time": 2476.0,
+    "name": "Yotbb",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-27T16:21:07Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 1387.0,
+    "elevation_gain": 17.0,
+    "id": "21491971087",
+    "moving_time": 500.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-27T16:10:38Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 14242.7,
+    "elevation_gain": 112.0,
+    "id": "21491971131",
+    "moving_time": 4620.0,
+    "name": "Becoming Dysgenic: Night Shift",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-27T17:10:22Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 12692.0,
+    "elevation_gain": 200.0,
+    "id": "21497466899",
+    "moving_time": 3682.0,
+    "name": "Slipping, tumbling",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-28T06:12:23Z",
+    "type": "NordicSki",
+    "year": 2026
   }
 ]
