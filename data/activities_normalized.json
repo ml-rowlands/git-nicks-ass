@@ -31457,5 +31457,31 @@
     "start_date_local": "2026-12-28T06:12:23Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 7063.8,
+    "elevation_gain": 615.0,
+    "id": "21504147841",
+    "moving_time": 5189.0,
+    "name": "Blended Beverage",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-28T17:24:48Z",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21504573331",
+    "moving_time": 1281.0,
+    "name": "Yotbb",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-28T20:09:01Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
