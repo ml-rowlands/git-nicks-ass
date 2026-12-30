@@ -31483,5 +31483,31 @@
     "start_date_local": "2026-12-28T20:09:01Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21514306476",
+    "moving_time": 1910.0,
+    "name": "Yotbb",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-29T12:49:55Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 13910.0,
+    "elevation_gain": 131.0,
+    "id": "21516965822",
+    "moving_time": 4651.0,
+    "name": "Slam poetry",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T17:14:27Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

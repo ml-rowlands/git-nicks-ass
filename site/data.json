@@ -21796,6 +21796,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21504573331",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 12,
+      "name": "Yotbb",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21514306476",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 17,
+      "name": "Slam poetry",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21516965822",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39735,6 +39753,15 @@
           "distance": 15629.7,
           "elevation_gain": 129.0,
           "moving_time": 5120.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21516965822"
+          ],
+          "count": 1,
+          "distance": 13910.0,
+          "elevation_gain": 131.0,
+          "moving_time": 4651.0
         }
       },
       "SkateNordicSki": {
@@ -41453,6 +41480,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1281.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21514306476"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1910.0
         }
       },
       "Workout": {
@@ -41486,7 +41522,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T15:08:43.759688+00:00",
+  "generated_at": "2026-12-30T15:09:01.345811+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/24295549",
   "repo": "ml-rowlands/git-nicks-ass",
