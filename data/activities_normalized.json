@@ -31509,5 +31509,31 @@
     "start_date_local": "2026-12-29T17:14:27Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 19300.2,
+    "elevation_gain": 323.7,
+    "id": "21528437558",
+    "moving_time": 5224.0,
+    "name": "How Kl\u00e6bo skis in his nightmares",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-30T15:56:25Z",
+    "type": "NordicSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 6768.2,
+    "elevation_gain": 160.6,
+    "id": "21529050646",
+    "moving_time": 2994.0,
+    "name": "And the F is for",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T18:08:13Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
