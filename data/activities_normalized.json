@@ -31535,5 +31535,31 @@
     "start_date_local": "2026-12-30T18:08:13Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 17270.0,
+    "elevation_gain": 216.0,
+    "id": "21540369264",
+    "moving_time": 3865.0,
+    "name": "Like a clapped out Dodge Durango",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "SkateNordicSki",
+    "start_date_local": "2026-12-31T16:18:50Z",
+    "type": "SkateNordicSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21541150435",
+    "moving_time": 599.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-31T20:15:39Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
