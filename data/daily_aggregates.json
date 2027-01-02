@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:08:46.953812+00:00",
+  "generated_at": "2027-01-02T15:07:14.250420+00:00",
   "years": {
     "2017": {
       "Elliptical": {
@@ -19738,6 +19738,30 @@
           "distance": 65396.0,
           "elevation_gain": 0.0,
           "moving_time": 39146.0
+        }
+      }
+    },
+    "2027": {
+      "SkateNordicSki": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21548481906"
+          ],
+          "count": 1,
+          "distance": 44877.0,
+          "elevation_gain": 867.0,
+          "moving_time": 10975.0
+        }
+      },
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21551158028"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2407.0
         }
       }
     }
